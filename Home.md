@@ -4,6 +4,7 @@
 * [GIL](https://habrahabr.ru/post/84629/)
 * [Magic methods](https://habrahabr.ru/post/186608/)
 * [Decorators](https://www.python.org/dev/peps/pep-0318/#examples)
+* [Object Model](https://habrahabr.ru/post/114576/)
 
 ### Interview
 [https://www.codementor.io/python/tutorial/essential-python-interview-questions](https://www.codementor.io/python/tutorial/essential-python-interview-questions)
