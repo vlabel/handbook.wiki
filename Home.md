@@ -7,6 +7,7 @@
 * [Object Model](https://habrahabr.ru/post/114576/)
 * [Slots](https://habrahabr.ru/post/137415/)
 * [Props](http://stackabuse.com/python-properties/)
+* [Yield](https://habrahabr.ru/post/132554/)
 
 ### Interview
 [https://www.codementor.io/python/tutorial/essential-python-interview-questions](https://www.codementor.io/python/tutorial/essential-python-interview-questions)
