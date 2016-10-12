@@ -8,3 +8,9 @@
 ### Interview
 [https://www.codementor.io/python/tutorial/essential-python-interview-questions](https://www.codementor.io/python/tutorial/essential-python-interview-questions)
 [https://www.reddit.com/r/Python/comments/1knw7z/python_interview_questions/?st=iu6nlp9x&sh=07eb263f](https://www.reddit.com/r/Python/comments/1knw7z/python_interview_questions/?st=iu6nlp9x&sh=07eb263f)
+
+
+## C++
+
+### Interview
+[http://career.guru99.com/top-100-c-interview-questions-answers/](http://career.guru99.com/top-100-c-interview-questions-answers/)
