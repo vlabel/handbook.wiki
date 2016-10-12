@@ -1,4 +1,3 @@
-Welcome to the handbook wiki!
- ## Python 
+## Python 
 
-    [Descriptors](https://habrahabr.ru/post/123216/)
+[Discriptors](https://habrahabr.ru/post/123216/)
