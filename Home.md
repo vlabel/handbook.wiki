@@ -23,3 +23,6 @@
 
 ### STL 
 [complexity](http://stackoverflow.com/questions/181693/what-are-the-complexity-guarantees-of-the-standard-containers)
+
+### Solutions
+[2 Stacks Sort](https://www.youtube.com/watch?v=Jhaf7G_sO3k)
