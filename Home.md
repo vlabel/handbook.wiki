@@ -14,6 +14,8 @@
 [https://www.reddit.com/r/Python/comments/1knw7z/python_interview_questions/?st=iu6nlp9x&sh=07eb263f](https://www.reddit.com/r/Python/comments/1knw7z/python_interview_questions/?st=iu6nlp9x&sh=07eb263f)
 [http://career.guru99.com/top-25-python-interview-questions/](http://career.guru99.com/top-25-python-interview-questions/)
 
+[Tree](https://www.quora.com/What-are-the-most-common-and-most-important-interview-questions-on-trees-binary-trees-BST-from-data-structures)
+
 
 ## C++
 
