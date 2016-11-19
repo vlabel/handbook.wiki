@@ -29,3 +29,19 @@
 
 ### Solutions
 [2 Stacks Sort](https://www.youtube.com/watch?v=Jhaf7G_sO3k)
+
+### Python memoty leaks
+**Size of**
+from pympler import asizeof
+asizeof.asizeof(my_object)
+
+**Guppy**
+from guppy import hpy; h=hpy()
+h.heap()
+
+**Resources**
+import resource
+print 'Memory usage: %s (kb)' % resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+
+[Heap](http://smira.ru/wp-content/uploads/2011/08/heapy.html)
+
