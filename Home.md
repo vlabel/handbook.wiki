@@ -45,3 +45,4 @@ print 'Memory usage: %s (kb)' % resource.getrusage(resource.RUSAGE_SELF).ru_maxr
 
 [Heap](http://smira.ru/wp-content/uploads/2011/08/heapy.html)
 
+**[Python Memory usage](https://dmalcolm.fedorapeople.org/presentations/MemoryUsage.pdf)**
